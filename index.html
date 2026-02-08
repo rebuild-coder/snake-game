@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>贪吃蛇游戏 - Snake Game</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <div class="game-wrapper">
+        <h1 class="game-title">🐍 贪吃蛇</h1>
+        
+        <!-- 分数面板 -->
+        <div class="score-board" id="scoreBoard"></div>
+        
+        <!-- 游戏容器 -->
+        <div class="game-container" id="gameContainer">
+            <canvas id="gameCanvas"></canvas>
+        </div>
+        
+        <!-- 控制提示 -->
+        <div class="controls">
+            <p><kbd>↑</kbd> <kbd>↓</kbd> <kbd>←</kbd> <kbd>→</kbd> 或 <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> 移动</p>
+            <p><kbd>空格</kbd> 暂停 | <kbd>R</kbd> 重新开始 | <kbd>M</kbd> 返回菜单</p>
+        </div>
+        
+        <!-- 菜单容器 -->
+        <div class="menu-container" id="menuContainer"></div>
+    </div>
+    
+    <!-- 常量定义 -->
+    <script src="src/utils/Constants.js"></script>
+    <!-- 工具类 -->
+    <script src="src/utils/Storage.js"></script>
+    <!-- 游戏核心 -->
+    <script src="src/core/Snake.js"></script>
+    <script src="src/core/Food.js"></script>
+    <script src="src/core/Collision.js"></script>
+    <script src="src/core/Game.js"></script>
+    <!-- UI 组件 -->
+    <script src="src/ui/ScoreBoard.js"></script>
+    <script src="src/ui/GameMenu.js"></script>
+    <!-- 主入口 -->
+    <script src="src/main.js"></script>
+</body>
+</html>
